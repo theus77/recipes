@@ -1,87 +1,74 @@
-# Liste de courses de la semaine
+# Courses de la semaine
 
-Pour six repas de quatre personnes, avec les tartines de la soupe et le pesto maison. Les 200 g de gouda de la liste par défaut couvrent les 150 g nécessaires aux tartines.
+6 repas pour 4 personnes · Quantités cumulées
 
 ## Viandes
-
-- [ ] 600 à 700 g d’américain préparé du boucher
-- [ ] 600 g de poulet désossé
+- [ ] Poulet désossé — 1,35 kg, dont 700 g de hauts de cuisse
 
 ## Entretien
-
 - [ ] Sacs poubelle — 1
 
 ## Épicerie et produits du monde
+- [ ] Riz basmati — 300 g
+- [ ] Lentilles corail — 300 g
+- [ ] Lait de coco — 400 ml
+- [ ] Pains naan — 4
+- [ ] Pains pita — 8
+- [ ] Bouillon de volaille — pour 10 cl
+- [ ] Bouillon de légumes — pour 40 cl
 
-- [ ] 530 g de riz cru
-- [ ] 1 boîte de haricots rouges de 400 g (environ 240 g égouttés)
-- [ ] 1 boîte de pois chiches de 400 g (environ 240 g égouttés)
-- [ ] 150 g de maïs égoutté
-- [ ] 150 ml de lait de coco
-- [ ] 800 ml à 1 l de bouillon de légumes peu salé
-- [ ] 1 c. à soupe rase de fécule de maïs
+## Huiles et assaisonnements
+- [ ] Huile neutre — 2 c. à soupe pour les pitas + cuisson
+- [ ] Paprika — 3 c. à café
+- [ ] Curry doux — 2 c. à café
+- [ ] Cumin — 2 c. à café
+- [ ] Curcuma — 1 c. à café
+- [ ] Coriandre moulue — 1 c. à café
+- [ ] Piment d’Espelette
+- [ ] Muscade
+- [ ] Sel
+- [ ] Poivre
 
-## Sauces et assaisonnements
+## Conserves de tomates
+- [ ] Tomates concassées — 800 g
 
-- [ ] 200 ml d’huile de colza (80 ml au goût neutre pour le pesto et 8 c. à soupe pour les autres plats)
-- [ ] 3 c. à soupe de sauce soja
-- [ ] 1 c. à soupe de miel
-- [ ] 1 c. à soupe de vinaigre
-- [ ] 1 c. à café de moutarde
-- [ ] Cornichons et petits oignons au vinaigre, selon le goût
-- [ ] 1 c. à café de paprika doux
-- [ ] ½ c. à café de cumin
-- [ ] 1 c. à café d’origan séché
-- [ ] 1 pincée de noix de muscade
-- [ ] Sel et poivre
-- [ ] Piment (facultatif)
-
-## Pâtes et conserves de tomates
-
-- [ ] 400 g de pâtes (penne, fusilli ou spaghetti)
-- [ ] 250 g d’orzo
-- [ ] 400 g de tomates concassées
-
-## Oignons, patates douces, fruits secs et herbes fraîches
-
-- [ ] 2 oignons et 1 oignon rouge (¼ utilisé)
-- [ ] 1 tête d’ail (5 gousses utilisées)
-- [ ] 1 kg de patates douces
-- [ ] 50 g de feuilles de basilic frais
-- [ ] 2 c. à soupe de persil haché
-- [ ] 1 c. à café de gingembre frais râpé
-- [ ] 50 g de pignons de pin ou de noix
-- [ ] 20 g de graines de courge
-- [ ] 20 g de cacahouètes non salées
+## Oignons, tubercules et herbes
+- [ ] Oignons — 2
+- [ ] Oignon rouge — 1 petit
+- [ ] Échalote — 1
+- [ ] Ail — 7 gousses
+- [ ] Patates douces — 1 kg
+- [ ] Gingembre — 2 cm
+- [ ] Persil
+- [ ] Thym
 
 ## Fruits et légumes frais
+- [ ] Poivrons — 3
+- [ ] Champignons de Paris — 500 g
+- [ ] Épinards frais — 600 g
+- [ ] Salade verte — 1
+- [ ] Céleri-rave — 1 gros (environ 900 g net)
+- [ ] Haricots princesse — 500 g
+- [ ] Carottes — 3
+- [ ] Chou rouge — ¼
+- [ ] Concombre — 1
+- [ ] Tomates — 3
+- [ ] Citron vert — 1
+- [ ] Citron jaune — 1 pour les pitas + de quoi presser 1 à 2 c. à soupe pour la hollandaise
 
-- [ ] 1 kg de chair de potiron, poids épluché et épépiné
-- [ ] 6 carottes
-- [ ] 2 concombres (1½ utilisé)
-- [ ] 350 g de salade verte
-- [ ] 6 poivrons, dont 4 gros à farcir
-- [ ] 300 g de tomates cerises
-- [ ] 2 avocats mûrs
-- [ ] 2 citrons verts
-- [ ] 1 citron jaune pour le pesto (facultatif)
+## Poisson
+- [ ] Filets de cabillaud — 750 g
 
-## Œufs
-
-- [ ] 4 œufs
+## Œufs et pâtes fraîches
+- [ ] Jaunes d’œufs — 3, de préférence pasteurisés
+- [ ] Tortellini frais à la ricotta — 800 g
 
 ## Produits laitiers
-
-- [ ] 200 g de gouda
-- [ ] 200 g de feta
-- [ ] 70 g de parmesan râpé, plus un peu pour servir
-- [ ] 125 g de yaourt nature
-- [ ] 100 ml de crème liquide (facultatif)
-
-## Déjeuner
-
-- [ ] 80 g de beurre de cacahouète non sucré
-
-## Boulangerie
-
-- [ ] 8 tranches de pain complet
+- [ ] Crème — 50 cl
+- [ ] Lait — 10 cl
+- [ ] Beurre — 210 g, dont 150 g de beurre doux
+- [ ] Yaourt grec — 250 g
+- [ ] Chèvre en bûche — 200 g
+- [ ] Parmesan râpé — 70 g
+- [ ] Fromage râpé — 50 g
+- [ ] Gouda — 200 g
