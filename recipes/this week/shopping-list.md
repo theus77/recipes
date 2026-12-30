@@ -1,74 +1,52 @@
-# Courses de la semaine
+# Liste de courses — rouleaux de printemps pour 12 personnes
 
-6 repas pour 4 personnes · Quantités cumulées
+Entrée : 24 rouleaux (8 au poulet, 8 au canard et 8 aux crevettes), soit 2 rouleaux par personne, accompagnés de sauce cacahuète.
 
 ## Viandes
-- [ ] Poulet désossé — 1,35 kg, dont 700 g de hauts de cuisse
 
-## Entretien
-- [ ] Sacs poubelle — 1
+- [ ] Filet de poulet — 250 g
+- [ ] Magret de canard — 1, environ 350 g
 
-## Épicerie et produits du monde
-- [ ] Riz basmati — 300 g
-- [ ] Lentilles corail — 300 g
-- [ ] Lait de coco — 400 ml
-- [ ] Pains naan — 4
-- [ ] Pains pita — 8
-- [ ] Bouillon de volaille — pour 10 cl
-- [ ] Bouillon de légumes — pour 40 cl
+## Épicerie et produits asiatiques
 
-## Huiles et assaisonnements
-- [ ] Huile neutre — 2 c. à soupe pour les pitas + cuisson
-- [ ] Paprika — 3 c. à café
-- [ ] Curry doux — 2 c. à café
-- [ ] Cumin — 2 c. à café
-- [ ] Curcuma — 1 c. à café
-- [ ] Coriandre moulue — 1 c. à café
-- [ ] Piment d’Espelette
-- [ ] Muscade
-- [ ] Sel
-- [ ] Poivre
+- [ ] Feuilles de riz de 22 cm — 24
+- [ ] Vermicelles de riz secs — 170 g
+- [ ] Sauce soja — 5 c. à s.
+- [ ] Sauce hoisin — 5 c. à s.
+- [ ] Mirin — 1 c. à s. (ou jus de pomme)
+- [ ] Vinaigre de riz — 1 c. à c.
+- [ ] Graines de sésame — 1 c. à s.
+- [ ] Mélange cinq-épices chinois — ½ c. à c. (facultatif)
+- [ ] Sriracha — un peu (facultatif)
 
-## Conserves de tomates
-- [ ] Tomates concassées — 800 g
+## Sauces et assaisonnements
 
-## Oignons, tubercules et herbes
-- [ ] Oignons — 2
-- [ ] Oignon rouge — 1 petit
-- [ ] Échalote — 1
-- [ ] Ail — 7 gousses
-- [ ] Patates douces — 1 kg
-- [ ] Gingembre — 2 cm
-- [ ] Persil
-- [ ] Thym
+- [ ] Beurre de cacahuète crémeux non sucré — 6 c. à s.
+- [ ] Huile neutre — 1 c. à c.
+- [ ] Miel — 2 c. à s.
+
+## Herbes, ail et fruits secs
+
+- [ ] Ail — 1 petite gousse
+- [ ] Gingembre frais — 1 c. à c. râpé, plus 1 c. à c. facultative pour la sauce
+- [ ] Coriandre — quelques brins
+- [ ] Menthe — 16 feuilles
+- [ ] Cacahuètes grillées — 1 c. à s. (facultatif)
 
 ## Fruits et légumes frais
-- [ ] Poivrons — 3
-- [ ] Champignons de Paris — 500 g
-- [ ] Épinards frais — 600 g
-- [ ] Salade verte — 1
-- [ ] Céleri-rave — 1 gros (environ 900 g net)
-- [ ] Haricots princesse — 500 g
-- [ ] Carottes — 3
-- [ ] Chou rouge — ¼
-- [ ] Concombre — 1
-- [ ] Tomates — 3
-- [ ] Citron vert — 1
-- [ ] Citron jaune — 1 pour les pitas + de quoi presser 1 à 2 c. à soupe pour la hollandaise
 
-## Poisson
-- [ ] Filets de cabillaud — 750 g
+- [ ] Carottes — 2
+- [ ] Concombre — 1½
+- [ ] Chou rouge — 100 g
+- [ ] Jeunes oignons — 2
+- [ ] Mangue mûre mais ferme — 1
+- [ ] Avocat — 1
+- [ ] Citron vert — 1, plus 2 c. à s. de jus pour la sauce
 
-## Œufs et pâtes fraîches
-- [ ] Jaunes d’œufs — 3, de préférence pasteurisés
-- [ ] Tortellini frais à la ricotta — 800 g
+## Poissons
+
+- [ ] Grosses crevettes roses cuites et décortiquées — 16, environ 200 g
 
 ## Produits laitiers
-- [ ] Crème — 50 cl
-- [ ] Lait — 10 cl
-- [ ] Beurre — 210 g, dont 150 g de beurre doux
-- [ ] Yaourt grec — 250 g
-- [ ] Chèvre en bûche — 200 g
-- [ ] Parmesan râpé — 70 g
-- [ ] Fromage râpé — 50 g
+
 - [ ] Gouda — 200 g
